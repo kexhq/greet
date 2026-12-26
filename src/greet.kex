@@ -3,16 +3,12 @@
 
 # Greet a user or the whole world!
 # @example
-#   Geet.greet("John")   # => prints: "Hello, John!"
-#   Greet.hello()        # => prints: "Hello, World!"
+#   Greet.greet("John")   # => prints: "Hello, John!"
+#   Greet.hello           # => prints: "Hello, World!"
 module Greet
 
-let greeting(name: String) = "Hello, ${name}!"
+let greeting(name: String) -> String = "Hello, ${name}!"
 
-foul greet(name: String) do
-  IO.printLine(name.greeting)
-end
+foul greet(name: String) -> Void = IO.printLine(name.greeting)
 
-foul hello() do
-  IO.printLine(greeting("World"))
-end
+foul hello -> Void = IO.printLine(greeting("World"))

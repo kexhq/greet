@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "kex": {"requirement": ">= 0.3.4", "version": "0.3.4"},
-  "otp": {"requirement": "", "release": 29},
-  "deps": {
-
-  }
+  "workspace": {"members": {"greet": "."}, "manifest_fingerprint": "c6ad56a89c564e4804aad7df202a4d94e6e255878d580aea3efb557e0b2241da"},
+  "toolchain": {"kex": "0.4.0", "kex_requirement": ">= 0.3.4", "otp": 29, "otp_requirement": ""},
+  "packages": {
+    "greet": {"version": "0.1.1", "source": "workspace", "git": "", "resolved": "", "commit": "", "subdir": "", "path": ".", "sha256": "", "groups": [], "dependencies": [], "plugins": {}, "workspace": true}
+  },
+  "plugins": {"approvals": {}}
 }

@@ -1,5 +1,5 @@
-bundle "greet" do
-  version("0.1.0")
+package "greet" do
+  version("0.1.1")
   description("Greet anyone")
   license("MIT")
   kex(">= 0.3.4")
