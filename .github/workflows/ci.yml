@@ -20,7 +20,7 @@ jobs:
       # `latest` is still 0.3.4. Back to `latest` once 0.4.0 is released.
       - uses: kexhq/setup-tey@v1
         with:
-          kex-version: 0.4.0-rc.8
+          kex-version: 0.4.0-rc.9
 
       - name: Install dependencies
         run: tey install
