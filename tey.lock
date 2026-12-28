@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "workspace": {"members": {"greet": "."}, "manifest_fingerprint": "c6ad56a89c564e4804aad7df202a4d94e6e255878d580aea3efb557e0b2241da"},
-  "toolchain": {"kex": "0.4.0", "kex_requirement": ">= 0.3.4", "otp": 29, "otp_requirement": ""},
+  "workspace": {"members": {"greet": "."}, "manifest_fingerprint": "50d1c08a45207bbe862f70e8af1e605b8691892192bcf052a7caecd76e8e5766"},
+  "toolchain": {"kex": "0.4.0", "kex_requirement": ">= 0.4.0", "otp": 29, "otp_requirement": ""},
   "packages": {
     "greet": {"version": "0.1.1", "source": "workspace", "git": "", "resolved": "", "commit": "", "subdir": "", "path": ".", "sha256": "", "groups": [], "dependencies": [], "plugins": {}, "workspace": true}
   },

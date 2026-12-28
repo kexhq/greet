@@ -2,5 +2,5 @@ package "greet" do
   version("0.1.1")
   description("Greet anyone")
   license("MIT")
-  kex(">= 0.3.4")
+  kex(">= 0.4.0")
 end
