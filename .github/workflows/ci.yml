@@ -19,7 +19,8 @@ jobs:
       - uses: kexhq/setup-tey@v1
 
       - name: Install dependencies
-        run: tey install
+        # Tey asks again when Kex or Erlang differ from the ones in tey.lock.
+        run: tey install --approve-plugins
 
       - name: Build
         run: tey build
