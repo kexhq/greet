@@ -3,4 +3,12 @@ package "greet" do
   description("Greet anyone")
   license("MIT")
   kex(">= 0.4.0")
+
+  group :dev do
+    tey("changesets", git: "https://github.com/kexhq/changesets", branch: "main")
+  end
+
+  command("change", run: "tey plugin changesets:add", description: "Add a changeset")
+  command("release", run: "tey plugin changesets:release", description: "Open the release pull request")
+  command("publish", run: "tey plugin changesets:publish", description: "Publish the release")
 end
