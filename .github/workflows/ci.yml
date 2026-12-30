@@ -17,13 +17,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: kexhq/setup-tey@v1
-
-      - name: Install dependencies
-        # Tey asks again when Kex or Erlang differ from the ones in tey.lock.
-        run: tey install --approve-plugins
-
-      - name: Build
-        run: tey build
-
-      - name: Test
-        run: tey test
+        with:
+          # Nobody can answer here when Tey asks to approve a plugin.
+          install-options: --approve-plugins
+          build: true
+          test: true
